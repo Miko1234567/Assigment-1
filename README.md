@@ -9,7 +9,7 @@ A small REST-style JSON API built with the built-in `http` module only. Data is 
 
 ## Install and run
 
-Requires Node.js 22 or newer. There are no runtime dependencies.
+Requires Node.js 26 or newer. There are no runtime dependencies.
 
 ```bash
 npm install     # nothing to download, creates no node_modules
