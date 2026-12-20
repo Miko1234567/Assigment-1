@@ -1,0 +1,47 @@
+[
+  {
+    "id": "6d0f3a52-1b7e-4c8a-9e34-2f5a8c1d7b01",
+    "description": "Lunch at the campus canteen",
+    "amount": 2500,
+    "category": "food",
+    "date": "2026-12-01",
+    "createdAt": "2026-12-01T12:30:00.000Z",
+    "updatedAt": "2026-12-01T12:30:00.000Z"
+  },
+  {
+    "id": "a3c91e47-5d2b-4f60-8b1c-7e9d4a2f6c02",
+    "description": "Monthly bus pass",
+    "amount": 6000,
+    "category": "transport",
+    "date": "2026-12-03",
+    "createdAt": "2026-12-03T08:10:00.000Z",
+    "updatedAt": "2026-12-03T08:10:00.000Z"
+  },
+  {
+    "id": "f27b8d13-9a4e-4e5c-a6d0-3c1b5e8f9a03",
+    "description": "Programming textbook",
+    "amount": 15000,
+    "category": "education",
+    "date": "2026-12-05",
+    "createdAt": "2026-12-05T15:45:00.000Z",
+    "updatedAt": "2026-12-05T15:45:00.000Z"
+  },
+  {
+    "id": "1e8c5a90-7f3d-4b2a-8d61-9a0e4c7b2d04",
+    "description": "Cinema tickets",
+    "amount": 4000,
+    "category": "entertainment",
+    "date": "2026-12-08",
+    "createdAt": "2026-12-08T19:20:00.000Z",
+    "updatedAt": "2026-12-08T19:20:00.000Z"
+  },
+  {
+    "id": "b45d2f68-0c9a-4a17-b3e5-6d8f1a7c3e05",
+    "description": "Groceries for the week",
+    "amount": 9800,
+    "category": "food",
+    "date": "2026-12-12",
+    "createdAt": "2026-12-12T17:05:00.000Z",
+    "updatedAt": "2026-12-12T17:05:00.000Z"
+  }
+]
