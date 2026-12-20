@@ -73,6 +73,4 @@ postman/assignment1.postman_collection.json   Postman collection v2.1
 
 Import `postman/assignment1.postman_collection.json`. It has 7 endpoint requests and 4 error cases (invalid JSON, validation error, record not found, method not allowed). Run the folder "Endpoints" in order: the POST request saves the new id for the next requests.
 
-## AI usage statement
 
-I used AI tools while working on this assignment: Gemini and ChatGPT to discuss the project structure and requirements, and Claude (Anthropic) to generate the code and the README, which I then ran, tested and reviewed.
